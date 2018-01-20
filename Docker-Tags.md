@@ -2,7 +2,7 @@
 
 ----
 
-The following table shows the relationship between the current **Docker Tag** _name_ and *Debian** _version_:  
+The following table shows the relationship between the current **Docker Tag** _name_ and **Debian** _version_:  
 
 <table>
   <thead>
