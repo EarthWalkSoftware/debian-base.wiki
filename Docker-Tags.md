@@ -13,23 +13,26 @@ The following table shows the relationship between the current **Docker Tag** _n
   </thead>
   <tbody>
     <tr>
-      <td>latest</td>
+      <td style="color:blue;">latest</td>
       <td>9.3</td>
     </tr>
     <tr>
-      <td>2.0.0</td>
+      <td style="color:blue;">2.0.0</td>
       <td>9.3</td>
     </tr>
     <tr>
-      <td>9.3</td>
+      <td style="color:blue;">9.3</td>
       <td>9.3</td>
     </tr>
     <tr>
-      <td>1.0.0</td>
+      <td colspan=2>&nbsp;</td>
+    </tr>
+    <tr>
+      <td style="color:green;">1.0.0</td>
       <td>9.2</td>
     </tr>
     <tr>
-      <td>9.2</td>
+      <td style="color:green;">9.2</td>
       <td>9.2</td>
     </tr>
   </tbody>
