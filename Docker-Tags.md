@@ -38,4 +38,4 @@ The following table shows the relationship between the current **Docker Tag** _n
   </tbody>
 </table>  
 
-**NOTE**:  The GitHub **Master** branch is the source for the Docker **edge** tag.
+**NOTE**:  The GitHub **Master** branch is the source for the Docker **latest** tag.
